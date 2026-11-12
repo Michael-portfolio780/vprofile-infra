@@ -1,0 +1,23 @@
+# Local Terraform state and cache
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+
+# OS generated files
+Thumbs.db
