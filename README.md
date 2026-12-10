@@ -10,7 +10,11 @@ This repository provisions:
 - Public subnets in 2 availability zones
 - Internet gateway and public route table
 - EKS cluster in the public subnet network
-- Managed node group with one `c7i-flex.large` worker in public subnets
+<<<<<<< HEAD
+- Managed node group with one `t3.large` worker in public subnets
+=======
+- Managed node group with one `t3.large` worker in public subnets
+>>>>>>> 2df636b453c52cb1e1ec38feccaa1bac7b25c8b1
 - EBS CSI driver via IRSA using the AWS managed addon
 
 ## Requirements
